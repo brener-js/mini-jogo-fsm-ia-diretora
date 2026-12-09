@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini-Jogo IA - FSM + IA Diretora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="page-wrapper">
+    <header class="page-header">
+      <h1>Mini-Jogo: FSM + IA Diretora</h1>
+      <p>Use WASD ou as setas para coletar as bolinhas. Bolinhas laranjas afastam o inimigo<br> e a IA Diretora ajusta o
+        ritmo do jogo.</p>
+    </header>
+
+    <section class="hud-bar">
+      <div class="hud-item">Pontos: <strong id="score-value">0</strong></div>
+      <div class="hud-item">FSM: <strong id="fsm-state-value">CHASE</strong></div>
+      <div class="hud-item">IA Diretora: <strong id="director-phase-value">CALMO</strong></div>
+      <button id="restart-btn" type="button">Reiniciar</button>
+    </section>
+
+    <canvas id="game-canvas"></canvas>
+
+    <footer class="page-footer">
+      <p>Desenvolvido por: <strong>Sérgio Brener</strong></p>
+    </footer>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
